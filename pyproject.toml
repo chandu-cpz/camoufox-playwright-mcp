@@ -23,7 +23,7 @@ classifiers = [
     "Topic :: Internet :: WWW/HTTP :: Browsers",
 ]
 dependencies = [
-    "camoufox[geoip]>=0.5.5",
+    "camoucat[geoip]>=0.5.12",
     "fastmcp>=3.4.2",
     "pillow>=11.0.0",
     "playwright>=1.59.0,<1.60",
